@@ -1,15 +1,15 @@
 {
-  "generated_at_utc": "2026-12-22T07:56:36.919246+00:00",
+  "generated_at_utc": "2026-12-22T15:28:29.498582+00:00",
   "pair": "GOLD (GC=F)",
-  "latest_price": 3610.9,
-  "day_change_pct": 0.0,
+  "latest_price": 3626.9,
+  "day_change_pct": -0.01,
   "signal": {
     "bias": "WAIT",
     "bias_label": "方向感なし",
     "stars": 2,
     "confidence": 50,
     "confidence_breakdown": {
-      "timeframes_note": "1時間足:下方向 / 4時間足:下方向 / 日足:中央 → 3時間足の方向が一致していません",
+      "timeframes_note": "1時間足:中央 / 4時間足:中央 / 日足:中央 → 3時間足の方向が一致していません",
       "calc_note": "3時間足の方向が揃っていないため、基本値50%のままです。"
     }
   },
@@ -27,33 +27,33 @@
     {
       "key": "h1",
       "label": "1時間足",
-      "position_sigma": -1.53,
-      "momentum": "DOWN",
-      "mid": 3645.13,
-      "upper": 3689.79,
-      "lower": 3600.48
+      "position_sigma": -0.11,
+      "momentum": "FLAT",
+      "mid": 3629.84,
+      "upper": 3677.54,
+      "lower": 3582.13
     },
     {
       "key": "h4",
       "label": "4時間足",
-      "position_sigma": -1.54,
-      "momentum": "DOWN",
-      "mid": 3700.46,
-      "upper": 3817.11,
-      "lower": 3583.8
+      "position_sigma": -1.09,
+      "momentum": "FLAT",
+      "mid": 3691.12,
+      "upper": 3808.72,
+      "lower": 3573.52
     },
     {
       "key": "d1",
       "label": "日足",
-      "position_sigma": -0.23,
+      "position_sigma": -0.11,
       "momentum": "FLAT",
-      "mid": 3641.37,
-      "upper": 3906.31,
-      "lower": 3376.43
+      "mid": 3642.02,
+      "upper": 3906.9,
+      "lower": 3377.14
     }
   ],
   "commentary": "方向感のない日は、休むも相場。無理に取りにいかない。",
-  "market_context": "金（GC=F）は現在$3,610.9付近で推移（直近1時間比+0.00%）。1時間・4時間・日足の方向が揃っておらず、方向感に乏しいレンジ地合い。明確な方向一致が出るまでは、無理に取りにいかず様子見が無難な局面。※このまとめは実データから自動生成された定型解説です。個別のニュース速報の内容までは反映していません。",
+  "market_context": "金（GC=F）は現在$3,626.9付近で推移（直近1時間比-0.01%）。1時間・4時間・日足の方向が揃っておらず、方向感に乏しいレンジ地合い。明確な方向一致が出るまでは、無理に取りにいかず様子見が無難な局面。※このまとめは実データから自動生成された定型解説です。個別のニュース速報の内容までは反映していません。",
   "news": [],
   "disclaimer": "本データはルールベースの参考情報であり、投資成果を保証するものではありません。"
 }
