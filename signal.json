@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-24T06:08:00.056621+00:00",
+  "generated_at_utc": "2026-12-24T13:43:42.793069+00:00",
   "pair": "GOLD (GC=F)",
   "latest_price": 3657.5,
   "day_change_pct": 0.18,
@@ -45,11 +45,11 @@
     {
       "key": "d1",
       "label": "日足",
-      "position_sigma": 0.54,
+      "position_sigma": 0.53,
       "momentum": "FLAT",
-      "mid": 3603.31,
-      "upper": 3827.29,
-      "lower": 3379.33
+      "mid": 3603.28,
+      "upper": 3827.25,
+      "lower": 3379.31
     }
   ],
   "commentary": "方向感のない日は、休むも相場。無理に取りにいかない。",
