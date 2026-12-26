@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-25T22:17:42.061322+00:00",
+  "generated_at_utc": "2026-12-26T02:27:53.878657+00:00",
   "pair": "GOLD (GC=F)",
   "latest_price": 3647.6,
   "day_change_pct": 0.07,
@@ -27,20 +27,20 @@
     {
       "key": "h1",
       "label": "1時間足",
-      "position_sigma": 1.87,
+      "position_sigma": 1.88,
       "momentum": "UP",
-      "mid": 3607.26,
-      "upper": 3649.33,
-      "lower": 3565.19
+      "mid": 3607.23,
+      "upper": 3649.31,
+      "lower": 3565.16
     },
     {
       "key": "h4",
       "label": "4時間足",
       "position_sigma": 0.27,
       "momentum": "FLAT",
-      "mid": 3634.81,
-      "upper": 3723.31,
-      "lower": 3546.32
+      "mid": 3634.83,
+      "upper": 3723.35,
+      "lower": 3546.3
     },
     {
       "key": "d1",
